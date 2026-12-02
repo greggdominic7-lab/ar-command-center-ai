@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR Command Center AI</title>
+<style>
+body {
+  background: #0b1120;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 24px;
+  max-width: 650px;
+  margin: auto;
+}
+input, textarea, button {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+input, textarea {
+  background: #1e293b;
+  color: white;
+  border: 1px solid #475569;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+}
+pre {
+  background: #1e293b;
+  padding: 16px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+</style>
+</head>
+<body>
+
+<h1>AR Command Center</h1>
+<h3>Live AI Connection Test</h3>
+
+<input id="token" type="password"
+ placeholder="AR access token" autocomplete="off">
+
+<textarea id="prompt" rows="5"
+ placeholder="Enter a test question"></textarea>
+
+<button id="test" onclick="connect()">
+  Test AI Connection
+</button
